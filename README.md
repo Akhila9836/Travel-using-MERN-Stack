@@ -1,2 +1,22 @@
-# Travel-using-MERN-Stack
-This project is a Travel Management Web Application built using the MERN stack. React.js is used for an interactive UI, Node.js and Express.js handle backend APIs, and MongoDB stores user, service, booking, and review data. It includes Admin, User, and Service Provider modules with secure, role-based access and real-time features.
+# Travel Using MERN Stack
+
+## 📌 Project Description
+Travel Using MERN Stack is a web-based travel management application built using the MERN stack (MongoDB, Express.js, React.js, Node.js).
+
+## 🚀 Features
+- User, Admin, and Service Provider modules
+- Secure authentication and authorization
+- Real-time weather information
+- Booking and service management
+- Review and rating system
+
+## 🛠️ Technologies Used
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+
+## 👥 Modules
+- Admin
+- User
+- Service Provider
